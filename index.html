@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Furniq, furniture made to your size, fabric and colour</title>
+<meta name="description" content="Sofas, beds, dining sets, centre tables and jhulas, made to order in Chanda Nagar, Hyderabad.">
+<meta name="robots" content="noindex"><!-- concept only: remove this line when the site goes live -->
+<meta property="og:type" content="website"><meta property="og:url" content="https://andepc4ai.github.io/furniq/">
+<meta property="og:title" content="Furniq, furniture made to your size, fabric and colour">
+<meta property="og:description" content="Pick a sofa, change its colour, and ask on WhatsApp. Website redesign concept.">
+<meta property="og:image" content="https://andepc4ai.github.io/furniq/img/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/boss-base.webp"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Urbanist:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161311);--ink:light-dark(#15110f,#f6f1ec);--soft:light-dark(#615a55,#b9afa7);--line:light-dark(#dcd7d2,#3b3430);--pan:light-dark(#f3f1ee,#211c19);--org:#ee5a24;--blk:#15110f;--t:Urbanist,"Century Gothic",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--t);font-weight:600;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}h2{font-size:clamp(32px,4.4vw,52px)}
+p{margin:0}img{max-width:100%;display:block}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;border:0;background:var(--blk);color:#fff;font-weight:600;text-decoration:none;transition:transform .2s,background .2s}.b:hover{transform:translateY(-2px)}.b.o{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.b.g{background:var(--org);color:var(--blk)}
+:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+#s-hero{--wall:#ee5a24;--sofa:#f4ead9;--on:#15110f;position:relative;background:var(--wall);color:var(--on);overflow:hidden;transition:background .7s,color .5s;isolation:isolate}
+#s-hero::after{content:"";position:absolute;inset:auto 0 0;height:25%;background:color-mix(in oklab,var(--wall) 84%,#fff);z-index:-2;transition:background .7s}
+#glow{position:absolute;width:1100px;height:1100px;left:-550px;top:-420px;border-radius:50%;background:radial-gradient(closest-side,#fff8,#fff3 40%,#fff0);z-index:-1;pointer-events:none;transform:translate(54vw,0)}
+#lamp{position:absolute;top:-30px;left:54%;width:150px;margin-left:-75px;transform-origin:50% 0;pointer-events:none;z-index:0}
+nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,32px);padding-block:16px;position:relative;z-index:3}
+nav img{width:160px;height:auto;border-radius:0 0 5px 5px;box-shadow:0 0 0 1.5px #15110f}nav .l{margin-left:auto;display:flex;gap:clamp(14px,2.2vw,30px)}nav .l a{text-decoration:none;font-weight:500;padding:11px 0}nav .l a:hover{text-decoration:underline;text-underline-offset:6px}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:end;min-height:min(600px,calc(100svh - 84px));padding-bottom:36px}
+.ht{align-self:center;position:relative;z-index:2;padding-block:16px 40px}h1{font-size:clamp(38px,5vw,64px)}.ht p{margin:20px 0 28px;max-width:38ch;font-size:18px}.ht div{display:flex;flex-wrap:wrap;gap:12px}
+#seat{position:relative;will-change:transform}#seat::after{content:"";position:absolute;left:3%;right:3%;bottom:-2.5%;height:9%;border-radius:50%;background:radial-gradient(closest-side,#0008,#0000);z-index:-1}
+#paint{position:relative;isolation:isolate}#paint img{width:100%;height:auto}#paint i{position:absolute;inset:0;background:var(--sofa);mix-blend-mode:multiply;-webkit-mask:url(img/boss-mask.webp) 0 0/100% 100%;mask:url(img/boss-mask.webp) 0 0/100% 100%}#paint i b{position:absolute;inset:0}#paint{touch-action:pan-y;cursor:crosshair}
+#sw{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:30px;font-size:15px}#sw span{flex:1 0 100%}#mine{min-height:44px;font-size:16px}#sw div{display:flex;gap:4px}
+#sw button{width:44px;height:44px;border-radius:50%;border:0;background:none;padding:6px}#sw button::before{content:"";display:block;width:100%;height:100%;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #fff,0 1px 6px #0006;transition:transform .2s}#sw button:hover::before{transform:scale(1.15)}#sw [aria-pressed=true]::before{box-shadow:0 0 0 3px var(--wall),0 0 0 6px var(--on)}
+@media(max-width:800px){.hg{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}.ht{padding:28px 0 90px}#seat{margin:0}#lamp{left:57%;width:60px;margin-left:-30px;top:-14px}nav .l a:not(.k){display:none}#s-hero::after{height:21%}nav{flex-wrap:nowrap}}
+</style>
+<header id="s-hero">
+<div id="glow"></div>
+<svg id="lamp" viewBox="0 0 150 260" aria-hidden="true"><path d="M75 0V150" stroke="#15110f" stroke-width="3"/><path d="M10 222a65 65 0 0 1 130 0z" fill="#15110f"/><path d="M75 157a65 65 0 0 1 65 65h-22a62 62 0 0 0-43-65z" fill="#3a302b"/><path d="M52 222a23 18 0 0 0 46 0z" fill="#fff4d6"/></svg>
+<div class="in">
+<nav><a href="#s-hero" aria-label="Furniq home"><img src="img/logo.png" alt="Furniq" width="456" height="80"></a><div class="l"><a href="#s-range">Collection</a><a href="#s-story">Our story</a><a href="#s-visit">Visit us</a><a class="k" data-wa href="https://wa.me/918980023308" target="_blank" rel="noopener">WhatsApp</a></div></nav>
+<div class="hg"><div class="ht"><h1 data-s="headline">Furniture made to your size, fabric and colour</h1><p data-s="intro">Furniq designs sofas, beds, dining sets, centre tables and jhulas in Hyderabad, and sells them at honest prices. Pick a piece, then change it until it fits your home.</p><div><a class="b" href="#s-range">Choose your piece</a><a class="b o" href="#s-help">Help me choose</a></div></div>
+<div><div id="seat"><div id="paint"><img src="img/boss-base.webp" alt="Boss sofa, shown in the colour you pick" width="1238" height="440"><i></i></div></div>
+<div id="sw"><span><b id="cname">Boss sofa in Ivory, ₹59,500</b><br>Move your cursor over the sofa or the dots to change its colour</span><div role="group" aria-label="Sofa colour"></div><a class="b" id="mine" href="https://wa.me/918980023308" target="_blank" rel="noopener">Ask for it in Ivory</a></div></div></div>
+</div></header>
+
+<style>
+#why{background:var(--blk);color:#fff}#why ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:34px;gap:24px}#why b{display:block;font:600 clamp(24px,2.5vw,32px)/1.1 var(--t);margin-bottom:6px}#why li{color:#cfc6bf;font-size:16px}#why li b{color:#fff}@media(max-width:800px){#why ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="why" aria-label="Why buy from Furniq"><ul class="in" id="facts"></ul></section>
+
+<style>
+#s-range{background:var(--pan)}#pin{position:sticky;top:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-top:clamp(18px,4vh,52px);overflow:hidden}#s-range .hd{width:100%;margin-block:0}#s-range h2{font-size:clamp(30px,3.8vw,48px)}#s-range .hd{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:end;justify-content:space-between}#s-range .hd p{max-width:38ch;color:var(--soft)}
+#wheel{position:relative;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;margin-top:8px;flex:none}#wheel.dr{cursor:grabbing}
+#disc{position:absolute;left:50%;top:0;border-radius:50%;background:var(--org);color:var(--blk)}
+#ring{position:absolute;inset:-5px;width:calc(100% + 10px);height:calc(100% + 10px);overflow:visible;pointer-events:none}
+#mid{position:absolute;left:50%;transform:translateX(-50%);bottom:24px;text-align:center;color:var(--blk);z-index:5}#mid h3{font-size:clamp(26px,4vw,50px)}#mid p{margin:6px 0 14px;font-size:clamp(14px,1.5vw,18px);font-weight:500}#mid div{display:flex;gap:10px;justify-content:center}#mid button{width:48px;height:48px;border-radius:50%;border:0;background:var(--blk);color:#fff;display:grid;place-items:center}#mid button:hover{background:#fff;color:var(--blk)}#mid #see{width:auto;border-radius:99px;padding:0 20px;font-weight:600;white-space:nowrap}
+.it{position:absolute;left:0;top:0;border:0;background:none;padding:0;will-change:transform;cursor:inherit}.it img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;pointer-events:none;filter:drop-shadow(0 10px 8px #0004)}.it.r img{border-radius:50%;object-fit:cover;aspect-ratio:1;width:auto;margin:auto}
+.it span{position:absolute;left:50%;top:100%;transform:translateX(-50%);font-weight:600;font-size:26px;white-space:nowrap;padding-top:8px;color:var(--ink)}@media(max-width:620px){.it span{display:none}}
+</style>
+<section id="s-range"><div id="pin"><div class="in hd"><h2>Spin the wheel to find your piece</h2><p>Scroll to turn it. Stop at what you need and open its products.</p></div>
+<div id="wheel" role="group" aria-label="Choose a category"><div id="disc"><svg id="ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98.5" fill="none" stroke="#15110f" stroke-width="1.6" stroke-dasharray=".5 4.657"/></svg></div>
+<div id="mid"><h3 id="cn" aria-live="polite">Sofas</h3><p id="cc"></p><div><button id="prev" aria-label="Previous category"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4 6 10l6 6"/></svg></button><button id="see">See products</button><button id="next" aria-label="Next category"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m8 4 6 6-6 6"/></svg></button></div></div></div></div></section>
+
+<style>
+#s-help{background:var(--blk);color:#fff;padding-block:clamp(44px,6vw,76px)}#s-help .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px clamp(28px,5vw,72px);align-items:start}#s-help .l p{color:#cfc6bf;margin-top:14px;max-width:34ch}
+#dots{display:flex;gap:6px;margin-top:26px;max-width:260px}#dots i{flex:1;height:6px;border-radius:9px;background:#4a403a}#dots i.on{background:var(--org)}#step{color:#cfc6bf;font-size:16px;margin-top:10px!important}
+#ask{min-height:330px}#ask>h3{font-size:clamp(24px,2.6vw,32px);margin-bottom:20px}.op{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,126px),1fr));gap:12px}.op button{border:0;border-radius:18px;background:#f3f1ee;color:#15110f;padding:18px;min-height:76px;font:600 20px/1.2 var(--t);text-align:left;transition:transform .2s,background .2s}.op button:hover{background:var(--org);transform:translateY(-3px)}.op small{display:block;font:400 15px/1.4 "Hanken Grotesk",sans-serif;margin-top:4px}.op img{height:84px;width:100%;object-fit:contain;margin-bottom:12px}
+#ask .c h3{color:#fff}#ask .c small{color:#cfc6bf}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tag{font-weight:600;color:var(--org);font-size:16px;margin-bottom:8px}.fa{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.fa .b{background:none;box-shadow:inset 0 0 0 1.5px #fff}.fa .b.g{background:var(--org);box-shadow:none}
+@media(max-width:800px){#s-help .in{grid-template-columns:minmax(0,1fr)}#ask{min-height:0}}@media(max-width:560px){.op{grid-template-columns:repeat(2,minmax(0,1fr))}.op button{font-size:18px;padding:14px}.g3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="s-help"><div class="in"><div class="l"><h2>Three taps, three matches</h2><p><span id="tot">76</span> pieces is a lot to compare. Answer up to three quick questions and we will narrow it to three.</p><div id="dots" aria-hidden="true"><i></i><i></i><i></i></div><p id="step"></p></div><div id="ask" aria-live="polite"></div></div></section>
+
+<style>
+#shop{padding-block:32px clamp(56px,7vw,96px)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:28px}#chips{display:flex;gap:6px;overflow-x:auto;flex:1 1 640px;padding:4px}#chips button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:0;background:var(--pan);font-weight:500}#chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input,select,textarea{min-height:44px;font-size:16px;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 14px;width:100%}.bar input{flex:1 1 170px;width:auto}.bar select{flex:0 1 190px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:30px 22px}
+.c{position:relative;perspective:900px}.c .open{display:block;width:100%;text-align:left;border:0;background:none;padding:0}
+.pic{position:relative;aspect-ratio:5/4;border-radius:18px;background:#f1efec;overflow:hidden;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;color:#15110f}
+.pic img{position:absolute;inset:9%;width:82%;height:82%;object-fit:contain;mix-blend-mode:multiply;transition:transform .35s ease-out;transform:translate(var(--tx,0),var(--ty,0))}.pic.f img{inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%;mix-blend-mode:normal;transform:scale(1.05) translate(var(--tx,0),var(--ty,0))}
+.pic::after{content:"";position:absolute;inset:0;background:radial-gradient(260px at var(--mx,50%) var(--my,50%),#fff9,#fff0);opacity:0;transition:opacity .25s;mix-blend-mode:soft-light}.c:hover .pic::after{opacity:1}
+.c h3{font-size:20px;line-height:1.2;margin:14px 0 2px}.c p{font-weight:600}.c small{font-size:14px;color:var(--soft);display:block}
+.hrt{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#15110f;display:grid;place-items:center;z-index:2}.hrt svg{fill:none;stroke:currentColor;stroke-width:2;transition:transform .2s}.hrt:hover svg{transform:scale(1.18)}.hrt[aria-pressed=true] svg{fill:var(--org);stroke:var(--org)}
+#more{margin:36px auto 0;display:flex}#seen{margin-top:56px;border-top:1.5px solid var(--line);padding-top:26px}#seen>h3{font-size:26px;margin-bottom:18px}#seen>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,200px),1fr));gap:20px}
+.dots6{display:flex;flex-wrap:wrap;gap:2px;margin-top:4px}.dots6 button{width:44px;height:44px;border:0;background:none;padding:7px}.dots6 button::before{content:"";display:block;width:100%;height:100%;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px #0005}.dots6 [aria-pressed=true]::before{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--org)}#dt ul{margin:16px 0 0;padding:0;list-style:none;font-size:15px;color:var(--soft)}#dt li{padding-left:24px;position:relative}#dt li::before{content:"";position:absolute;left:4px;top:.4em;width:6px;height:10px;border:solid var(--org);border-width:0 2.5px 2.5px 0;transform:rotate(40deg)}
+#none{padding:50px 0;text-align:center;color:var(--soft)}
+#list{position:fixed;z-index:20;left:50%;bottom:16px;transform:translateX(-50%);background:var(--blk);color:#fff;border-radius:99px;padding:6px 6px 6px 22px;display:flex;gap:16px;align-items:center;box-shadow:0 10px 30px #0006;white-space:nowrap;border:1px solid #4a403a}
+</style>
+<section id="shop"><div class="in"><div class="bar"><div id="chips" role="group" aria-label="Category"></div><input id="q" type="search" placeholder="Search by name" aria-label="Search products"><select id="sort" aria-label="Sort"><option value="">Newest first</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option></select></div>
+<div id="grid"></div><p id="none" hidden>Nothing matches that search. Try another name or category.</p><button class="b o" id="more" hidden>Show more</button><div id="seen" hidden><h3>Pick up where you left off</h3><div></div></div></div></section>
+<div id="list" hidden><span></span><a class="b g" target="_blank" rel="noopener">Send on WhatsApp</a></div>
+
+<style>
+#how{background:var(--org);color:var(--blk);padding-block:clamp(48px,6vw,84px)}#how ol{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}#how li{border-top:2px solid var(--blk);padding-top:18px}#how h3{font-size:26px;margin-bottom:8px}@media(max-width:700px){#how ol{grid-template-columns:minmax(0,1fr)}}
+#s-story .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center;padding-block:clamp(56px,7vw,100px)}#s-story img{border-radius:999px 999px 18px 18px;width:100%;aspect-ratio:1/1.08;object-fit:cover}#s-story p{margin-top:18px;max-width:54ch}#s-story figure{margin:34px 0 0;border-top:1.5px solid var(--line);padding-top:22px}#s-story blockquote{margin:0;font:600 26px/1.2 var(--t)}#s-story figcaption{color:var(--soft);margin-top:6px;font-size:16px}@media(max-width:800px){#s-story .in{grid-template-columns:minmax(0,1fr)}}
+#s-visit{background:var(--blk);color:#fff;position:relative;overflow:hidden}#s-visit .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px;align-items:end;padding-top:clamp(52px,7vw,96px)}#s-visit p{font-size:20px;margin:20px 0 26px;max-width:34ch}#s-visit .bt{display:flex;flex-wrap:wrap;gap:12px}#s-visit dl{margin:32px 0 48px;display:grid;grid-template-columns:auto 1fr;gap:6px 20px}#s-visit dt{color:#b9afa7}#s-visit dd{margin:0;overflow-wrap:anywhere}#s-visit .ar{background:var(--org);border-radius:999px 999px 0 0;padding:16% 12% 0;display:flex;justify-content:center;align-items:end}#s-visit .ar img{width:74%;margin-bottom:-2px}
+footer{background:var(--blk);color:#b9afa7;font-size:15px;border-top:1px solid #3b3430}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding-block:16px 84px}footer a,footer button{color:#fff;background:none;border:0;padding:10px 0;text-decoration:underline;text-underline-offset:4px}footer span{flex:1 1 300px}@media(max-width:800px){#s-visit .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how"><div class="in"><h2>How a made-to-order piece happens</h2><ol><li><h3>Shortlist</h3><p>Tap the heart on anything you like. Your shortlist goes to the showroom as one WhatsApp message.</p></li><li><h3>Customise</h3><p>Tell the team your room size, upholstery and colour. Sofas and dining pieces can be changed on all three.</p></li><li><h3>Sit on it first</h3><p>Visit the Chanda Nagar showroom, see the materials, and confirm the final price before you order.</p></li></ol></div></section>
+<section id="s-story"><div class="in"><img src="img/balcony.jpg" alt="Wooden jhula with grey cushions on a balcony" loading="lazy"><div><h2>Designed by Ketan Patel, made in India</h2><p>Ketan founded Furniq and heads its design. He has spent over a decade on tailor-made furniture, and works with each customer on the details.</p><p>The aim is simple: globally inspired design and good raw material, at a price an Indian home can plan for.</p><figure><blockquote>“Nice collection and fair prices”</blockquote><figcaption>Amar, one of 76 Google reviews. <a href="https://maps.app.goo.gl/LukCiqisvzLepzAh9" target="_blank" rel="noopener">Read them on Google</a></figcaption></figure></div></div></section>
+<section id="s-visit"><div class="in"><div><h2>Visit the showroom</h2><p data-s="address">G8, Eeco Valley, Madhavpuri Hills, Chanda Nagar, Hyderabad</p><div class="bt"><a class="b g" href="https://maps.app.goo.gl/LukCiqisvzLepzAh9" target="_blank" rel="noopener">Get directions</a><a class="b o" data-wa href="https://wa.me/918980023308" target="_blank" rel="noopener">WhatsApp the showroom</a></div><dl><dt>Call</dt><dd data-s="phone">+91 89800 23308</dd><dt>Email</dt><dd>mail.furniq@gmail.com</dd></dl></div><div class="ar"><img src="img/chair.webp" alt="Porche dining chair" width="715" height="928" style="height:auto"></div></div></section>
+<footer><div class="in"><span>Redesign concept. The current store is at <a href="https://furniq.in/" target="_blank" rel="noopener">furniq.in</a></span><a href="https://instagram.com/furniq.in" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/furniq.in" target="_blank" rel="noopener">Facebook</a><button id="mg">Manage website</button></div></footer>
+
+<style>
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:22px;width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}dialog::backdrop{background:#0009}
+.x{position:sticky;float:right;top:12px;margin:12px 12px 0 0;width:44px;height:44px;border-radius:50%;border:0;background:var(--blk);color:#fff;z-index:4;font-size:22px;line-height:1}
+#dp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);clear:both}#view .x{position:absolute;right:0}#dp .pic{border-radius:0;aspect-ratio:auto;min-height:320px;transform:none}#dt{padding:32px}#dt h2{font-size:32px;padding-right:46px}#dt .pr{font:600 24px var(--t);margin:10px 0}label{display:block;font-weight:500;font-size:15px;margin-top:12px}label input,label select,label textarea{margin-top:4px;font-weight:400}#dt .b{margin-top:20px;width:100%}
+@media(max-width:700px){#dp{grid-template-columns:minmax(0,1fr)}#dt{padding:20px}#dp .pic{min-height:240px}}
+#man .p{padding:28px clamp(16px,3vw,36px) 36px}#man h2{font-size:34px}#ms{margin:8px 0 18px;color:var(--soft);font-size:16px}.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px;margin-bottom:18px}.tabs button{flex:none;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--pan);font-weight:500}.tabs [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tl{display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap}.tl input{flex:1 1 200px;width:auto}
+.r{display:grid;grid-template-columns:64px minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.r img{width:64px;height:50px;object-fit:contain;background:#f1efec;border-radius:8px}.r small{display:block;color:var(--soft);font-size:14px}.r button{min-height:44px;border:0;background:none;text-decoration:underline;text-underline-offset:4px;font-weight:500}.r.off{opacity:.55}
+.fm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}.fm .w{grid-column:1/-1}.fm .ck{display:flex;gap:10px;align-items:center}.ck input{width:22px;min-height:22px;margin:0;accent-color:var(--org)}.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}@media(max-width:560px){.fm{grid-template-columns:minmax(0,1fr)}.r{gap:8px}}
+</style>
+<style>#toast{border:0;margin:0 auto auto;top:20px;inset-inline:16px;width:max-content;max-width:calc(100vw - 32px);background:var(--org);color:#15110f;border-radius:14px;padding:14px 20px;font-weight:600;box-shadow:0 10px 30px #0006}.hint{font-size:15px;color:var(--soft);margin-top:10px!important}#s-help .hint{color:#cfc6bf}</style>
+<div id="toast" popover="manual" role="status"></div>
+<dialog id="view" aria-labelledby="dn"><button class="x" aria-label="Close">×</button><div id="dp"></div></dialog>
+<dialog id="man" aria-label="Manage website"><button class="x" aria-label="Close">×</button><div class="p"><h2>Manage website</h2><p id="ms" role="status">Changes show on the site as soon as you save.</p><div class="tabs"><button data-t="products">Products</button><button data-t="categories">Categories</button><button data-t="home">Homepage</button></div><div id="mb"></div></div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹'+Number(n||0).toLocaleString('en-IN');
+const cost=p=>inr(p.price)+(p.max>p.price?' – '+inr(p.max):'');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const src=v=>/^(img\/[\w.-]+|\/_blob\/[\w.-]+|data:image\/(jpeg|png|webp);base64,[\w+\/=]+)$/.test(v||'')?v:'';
+let base={categories:[],products:[]},ov={products:{},categories:{}},cats=[],items=[];
+const site0={headline:$('[data-s=headline]').textContent,intro:$('[data-s=intro]').textContent,address:$('[data-s=address]').textContent,phone:$('[data-s=phone]').textContent,whatsapp:'918980023308',facts:'1 year warranty | On Furniq pieces\n2 years of service | On demand, after your piece is home\nRepair hotline | A direct number just for repairs\nHonest prices | Listed on every piece, from ₹8,000'};
+let site={...site0},cat='sofa',shown=8,liked=new Set();
+try{liked=new Set(JSON.parse(localStorage.getItem('fq-like')||'[]'))}catch{}
+const wa=t=>'https://wa.me/'+String(site.whatsapp).replace(/\D/g,'')+(t?'?text='+encodeURIComponent(t):'');
+
+/* menu links scroll without touching the address, so a copied link always opens at the first screen */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();$(a.getAttribute('href'))?.scrollIntoView({behavior:calm?'auto':'smooth'})});
+const clean=()=>{if(location.hash)try{history.replaceState(null,'',location.pathname+location.search)}catch{}};clean();addEventListener('hashchange',clean);
+
+/* hero */
+const cols=[['Ivory','#f7ecdb','#ee5a24','#15110f'],['Teal','#1f7f83','#f3b63a','#15110f'],['Mustard','#eaa81f','#1f4a43','#fff'],['Blush','#f0aaa6','#5d1c30','#fff'],['Midnight','#33558c','#c9dbe8','#15110f'],['Ember','#f0602b','#f3ddc7','#15110f']];
+$('#sw div').innerHTML=cols.map((c,i)=>`<button style="--c:${c[1]}" aria-label="${c[0]}" title="${c[0]}" aria-pressed="${!i}"></button>`).join('');
+/* colour follows the cursor: it spreads over the sofa from where the mouse is */
+let hue=0,want=null,lastHue=0,hueT=0;
+function dye(i,x,y){
+  hue=i;lastHue=performance.now();const[name,c,wall,on]=cols[i],st=$('#s-hero').style,box=$('#paint i'),b=document.createElement('b');
+  b.style.background=c;box.append(b);
+  mineLink(name);st.setProperty('--wall',wall);st.setProperty('--on',on);$('#cname').textContent=`Boss sofa in ${name}, ₹59,500`;
+  $$('#sw button').forEach((s,k)=>s.setAttribute('aria-pressed',k===i));
+  b.animate([{clipPath:`circle(0 at ${x}% ${y}%)`},{clipPath:`circle(150% at ${x}% ${y}%)`}],{duration:650,easing:'cubic-bezier(.3,.6,.3,1)'}).finished.then(()=>{while(box.firstChild&&box.firstChild!==b)box.firstChild.remove()},()=>{});
+}
+const mineLink=n=>{$('#mine').textContent='Ask for it in '+n;$('#mine').href=wa(`Hi Furniq, I designed a Boss sofa in ${n.toLowerCase()} on your website (${inr(59500)}). Is this colour available, and what sizes can you make?\nOriginal photo: https://furniq.in/wp-content/uploads/2025/03/6-2.png`);clearTimeout(mineLink.t);mineLink.t=setTimeout(()=>attach($('#mine'),[{name:'Boss sofa in '+n,price:59500,dye:cols.find(c=>c[0]===n)[1]}]),250)};
+/* at most about three changes a second, so a fast sweep never flashes */
+function pick(i,x,y){want=[i,x,y];if(hueT)return;const wait=Math.max(0,320-(performance.now()-lastHue));const run=()=>{hueT=0;if(want[0]!==hue)dye(...want)};if(wait)hueT=setTimeout(run,wait);else run()}
+$$('#sw button').forEach((b,i)=>{const x=60+i*7;b.addEventListener('pointerenter',()=>pick(i,x,100));b.onclick=()=>pick(i,x,100)});
+$('#paint').addEventListener('pointermove',e=>{if(Math.abs(e.movementY)>Math.abs(e.movementX))return; /* heading for a button, not choosing */const q=$('#paint').getBoundingClientRect(),x=(e.clientX-q.left)/q.width,y=(e.clientY-q.top)/q.height;pick(Math.max(0,Math.min(cols.length-1,Math.floor(x*cols.length))),x*100,y*100)});
+/* the lamp cord shortens so the shade always hangs clear above the sofa */
+function hang(){const l=$('#lamp'),hero=$('#s-hero').getBoundingClientRect();l.style.top=l.style.width=l.style.marginLeft='';const room=$('#seat').getBoundingClientRect().top-hero.top-34,w0=l.clientWidth,w=Math.max(60,Math.min(w0,room*.95)),H=w*1.6;l.style.width=w+'px';l.style.marginLeft=-w/2+'px';l.style.top=Math.min(parseFloat(getComputedStyle(l).top),room-H)+'px'}
+const lo=new ResizeObserver(hang);lo.observe($('#s-hero'));lo.observe($('#seat'));
+let tx=0,cx=0,ty=0,cy=0,run=0;
+const sway=()=>{cx+=(tx-cx)*.07;cy+=(ty-cy)*.07;const w=$('#s-hero').clientWidth;$('#lamp').style.transform=`rotate(${-cx*16}deg)`;$('#glow').style.transform=`translate(${w*(w>800?.54:.57)+cx*w*.3}px,${cy*70}px)`;$('#seat').style.transform=`translate(${-cx*16}px,${-cy*7}px)`;run=Math.abs(tx-cx)+Math.abs(ty-cy)>.002?requestAnimationFrame(sway):0};
+$('#s-hero').addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const r=$('#s-hero').getBoundingClientRect();tx=(e.clientX-r.left)/r.width*2-1.08;ty=(e.clientY-r.top)/r.height*2-1;tx=Math.max(-1.2,Math.min(.92,tx));if(!run)run=requestAnimationFrame(sway)});
+
+/* data */
+function build(){
+  const mix=(a,o)=>{const m=new Map(a.map(x=>[x.id,x]));for(const[k,v]of Object.entries(o))m.set(k,{...m.get(k),...v,id:k});return[...m.values()]};
+  cats=mix(base.categories,ov.categories).sort((a,b)=>(a.order||99)-(b.order||99));
+  const all=mix(base.products,ov.products);items=[...all.filter(p=>!/^p\d+$/.test(p.id)).reverse(),...all.filter(p=>/^p\d+$/.test(p.id))];
+  if(cat!=='all'&&!vis().some(c=>c.id===cat))cat=vis()[0]?.id||'all';
+}
+const vis=()=>cats.filter(c=>!c.hidden),live=()=>items.filter(p=>!p.hidden&&vis().some(c=>c.id===p.cat));
+function paintSite(){
+  for(const k of['headline','intro','address','phone'])$(`[data-s=${k}]`).textContent=site[k]||site0[k];
+  mineLink(cols[hue][0]);$$('[data-wa]').forEach(a=>a.href=wa('Hi Furniq, I would like to know more about your furniture.'));
+  $('#facts').innerHTML=String(site.facts).split('\n').filter(l=>l.trim()).slice(0,4).map(l=>{const[a,b]=l.split('|');return`<li><b>${esc(a.trim())}</b>${esc((b||'').trim())}</li>`}).join('');
+}
+
+/* photo with the enquiry: WhatsApp links carry text only, so the picture is drawn here, copied on tap and pasted in the chat */
+const load=s=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=s});
+async function dyed(c){const[a,m]=await Promise.all([load('img/boss-base.webp'),load('img/boss-mask.webp')]),W=a.naturalWidth,H=a.naturalHeight,k=document.createElement('canvas'),t=document.createElement('canvas');k.width=t.width=W;k.height=t.height=H;
+  const y=t.getContext('2d');y.drawImage(m,0,0,W,H);y.globalCompositeOperation='source-in';y.fillStyle=c;y.fillRect(0,0,W,H);
+  const x=k.getContext('2d');x.drawImage(a,0,0);x.globalCompositeOperation='multiply';x.drawImage(t,0,0);return k}
+async function sheet(list){
+  list=list.slice(0,6);const n=list.length,q=n>1?2:1,w=n>1?560:900,ih=n>1?400:620,th=n>1?96:120,k=document.createElement('canvas'),R=Math.ceil(n/q);k.width=w*q;k.height=(ih+th)*R;const x=k.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,k.width,k.height);
+  await Promise.all(list.map(async(p,i)=>{const im=p.dye?await dyed(p.dye):await load(src(p.img)),X=i%q*w,Y=Math.floor(i/q)*(ih+th),iw=im.naturalWidth||im.width,h=im.naturalHeight||im.height,s=Math.min((w-40)/iw,(ih-40)/h);x.drawImage(im,X+(w-iw*s)/2,Y+(ih-h*s)/2,iw*s,h*s);
+    x.fillStyle='#15110f';x.font=`600 ${n>1?26:40}px Urbanist,sans-serif`;x.fillText(p.name,X+24,Y+ih+(n>1?28:44),w-48);x.font=`500 ${n>1?24:34}px "Hanken Grotesk",sans-serif`;x.fillStyle='#b53a0c';x.fillText(cost(p),X+24,Y+ih+(n>1?64:92),w-48)}));
+  return new Promise(ok=>k.toBlob(ok,'image/png'))}
+let toastT=0;const toast=t=>{const e=$('#toast');e.textContent=t;try{e.hidePopover();e.showPopover()}catch{}clearTimeout(toastT);toastT=setTimeout(()=>{try{e.hidePopover()}catch{}},9000)};
+const canCopy=!!(window.ClipboardItem&&navigator.clipboard?.write);
+const hint=canCopy?'The photo is copied when you tap. Paste it in the chat, then send.':'The message includes a link to the photo.';
+/* draw ahead of time, so the copy finishes before WhatsApp takes over the screen */
+function attach(a,list){const id=a._n=(a._n||0)+1;a._blob=null;if(!canCopy||!list.length)return;sheet(list).then(b=>{if(a._n===id)a._blob=b}).catch(()=>{});
+  if(a._on)return;a._on=1;let done=0;const go=()=>{if(performance.now()-done<1500)return;done=performance.now();if(!a._blob)return toast('The photo is not ready yet. The message has a link to it.');navigator.clipboard.write([new ClipboardItem({'image/png':a._blob})]).then(()=>toast('Photo copied. Paste it in the WhatsApp chat, then send.'),()=>toast('This browser did not copy the photo. The message has a link to it.'))};
+  a.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0)go()});a.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')go()});a.addEventListener('click',go)}
+const line=p=>`${p.name}, ${cost(p)}`+(/^https:\/\//.test(p.link||'')?`\n${p.link}`:'');
+
+/* semicircle wheel */
+const STEP=280,wh=$('#wheel');let pos=0,goal=0,G={},spin=0,els=[],sx=null,sp=0,moved=false;
+function wheelBuild(){els.forEach(e=>e.remove());els=vis().map((c,i)=>{const b=document.createElement('button');b.className='it'+(/\.webp$/.test(c.cover)?'':' r');b.setAttribute('aria-label',c.name);b.innerHTML=`<img alt="" draggable="false" src="${esc(src(c.cover)||src(items.find(p=>p.cat===c.id)?.img))}"><span>${esc(c.name)}</span>`;b.onclick=()=>{if(moved)return;vis()[i].id===cat?see():go(i)};wh.append(b);return b});$('#s-range').style.height=`calc(100svh + ${Math.max(0,els.length-1)*STEP}px)`;const i=vis().findIndex(c=>c.id===cat);if(i>=0)pos=goal=i;size()}
+function size(){const W=wh.clientWidth,w=Math.min(W,1040),sm=W<620,k=sm?.904:.544,room=innerHeight-$('#s-range .hd').offsetHeight-Math.min(52,Math.max(18,innerHeight*.04))-38,z=Math.min(w,Math.max(280,room/k)),r=z*(sm?.46:.31),iw=z*(sm?.74:.39);G={W,r,iw,ih:iw*.6,H:r+iw*.6+26};wh.style.height=G.H+'px';const d=$('#disc').style;d.width=d.height=r*2+'px';d.marginLeft=-r+'px';d.top=G.H-r+'px';$('#mid').style.width=r*1.5+'px';draw()}
+function draw(){const n=els.length;if(!n)return;els.forEach((e,i)=>{let d=i-pos;if(n>4)d=((d+n/2)%n+n)%n-n/2;const a=d*36*Math.PI/180,t=Math.min(1,Math.abs(d)/2),s=1-.52*t,off=G.r+8+(.3+.17*Math.abs(Math.sin(a)))*G.iw*s;const x=G.W/2+Math.sin(a)*off,y=G.H-Math.cos(a)*off;e.style.width=G.iw+'px';e.style.height=G.ih+'px';e.style.transform=`translate(${x-G.iw/2}px,${y-G.ih/2}px) scale(${s})`;const o=Math.max(0,Math.min(1,(2.5-Math.abs(d))*2.5));e.style.opacity=o;e.style.visibility=o?'visible':'hidden';e.style.zIndex=Math.round(4-t*3);e.lastChild.style.opacity=Math.max(0,Math.min(1,Math.abs(d)*2-1))});$('#ring').style.transform=`rotate(${-pos*36}deg)`}
+/* scrolling the page turns the wheel: the section stays pinned while each category takes STEP px of scroll */
+const glide=()=>{pos+=(goal-pos)*.2;if(Math.abs(goal-pos)<.002){pos=goal;spin=0}else spin=requestAnimationFrame(glide);draw()};
+const turn=g=>{goal=g;if(!spin&&sx===null)spin=requestAnimationFrame(glide)};
+const top0=()=>$('#s-range').getBoundingClientRect().top;
+let chosen=false,hold=0,calmT=0;
+function onScroll(){
+  const n=els.length;if(!n||hold||sx!==null)return;
+  const gone=-top0(),max=(n-1)*STEP;
+  if(gone>max+60){if(!chosen&&cat!=='all'){cat='all';shown=8;paint()}return}
+  if(gone>=max&&chosen)return;
+  chosen=false;const t=Math.max(0,Math.min(max,gone))/STEP,i=Math.round(t),f=t-i;
+  turn(i+Math.sign(f)*4*f*f*.5);
+  if(vis()[i].id!==cat){cat=vis()[i].id;shown=8;paint()}
+  clearTimeout(calmT);calmT=setTimeout(()=>{if(sx===null&&!hold)turn(Math.round(goal))},160);
+}
+addEventListener('scroll',onScroll,{passive:true});
+const glideTo=y=>scrollTo({top:scrollY+y,behavior:calm?'auto':'smooth'});
+function go(i){const n=els.length;if(!n)return;i=((Math.round(i)%n)+n)%n;chosen=false;glideTo(top0()+i*STEP)}
+function see(){hold=1;chosen=true;clearTimeout(calmT);turn(Math.round(goal));glideTo($('#shop').getBoundingClientRect().top);setTimeout(()=>hold=0,1100)}
+$('#see').onclick=see;
+const now=()=>Math.max(0,vis().findIndex(c=>c.id===cat));$('#prev').onclick=()=>go(now()-1);$('#next').onclick=()=>go(now()+1);
+wh.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(now()-1)}if(e.key==='ArrowRight'){e.preventDefault();go(now()+1)}});
+
+wh.addEventListener('pointerdown',e=>{if(e.target.closest('#mid button'))return;sx=e.clientX;sp=pos;moved=false});
+addEventListener('pointermove',e=>{if(sx===null)return;const dx=e.clientX-sx;if(Math.abs(dx)>6&&!moved){moved=true;wh.classList.add('dr');cancelAnimationFrame(spin);spin=0}if(moved){pos=sp-dx/(G.r*.75);pos=Math.max(0,Math.min(els.length-1,pos));draw()}});
+const up=()=>{if(sx===null)return;sx=null;wh.classList.remove('dr');if(moved){const p=Math.round(pos);turn(p);go(p);setTimeout(()=>moved=false,0)}};
+addEventListener('pointerup',up);addEventListener('pointercancel',up);
+const wo=new ResizeObserver(size);wo.observe($('#pin'));addEventListener('resize',size);
+
+/* shop */
+const pic=p=>`<div class="pic${p.photo?' f':''}"><img src="${esc(src(p.img))}" alt="${esc(p.name)}" loading="lazy"></div>`;
+const heart='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4.3 4.3 0 0 1 8-2 4.3 4.3 0 0 1 8 2c0 6-8 11-8 11z"/></svg>';
+const card=(p,tag)=>`<article class="c" data-id="${esc(p.id)}">${tag?`<p class="tag">${esc(tag)}</p>`:''}<button class="open">${pic(p)}<h3>${esc(p.name)}</h3><p>${cost(p)}</p>${p.custom?'<small>Can be customised</small>':''}</button>${tag?'':`<button class="hrt" aria-label="Shortlist ${esc(p.name)}" aria-pressed="${liked.has(p.id)}">${heart}</button>`}</article>`;
+function paint(){
+  const L=live(),c=vis().find(c=>c.id===cat),w=c||vis()[((goal%els.length)+els.length)%els.length];
+  if(w){const m=L.filter(p=>p.cat===w.id);$('#cn').textContent=w.name;$('#see').textContent='See '+w.name.toLowerCase();$('#cc').textContent=m.length?`${m.length} piece${m.length>1?'s':''} from ${inr(Math.min(...m.map(p=>p.price)))}`:'Coming soon'}
+  $('#chips').innerHTML=[{id:'all',name:'All'},...vis()].map(c=>`<button data-c="${esc(c.id)}" aria-pressed="${c.id===cat}">${esc(c.name)} ${c.id==='all'?L.length:L.filter(p=>p.cat===c.id).length}</button>`).join('');
+  const q=$('#q').value.trim().toLowerCase(),s=$('#sort').value;
+  let r=L.filter(p=>(q||cat==='all'||p.cat===cat)&&(!q||(p.name+' '+(p.note||'')+' '+cats.find(c=>c.id===p.cat)?.name).toLowerCase().includes(q)));
+  if(s)r=[...r].sort((a,b)=>s==='lo'?a.price-b.price:b.price-a.price);
+  $('#grid').innerHTML=r.slice(0,shown).map(p=>card(p)).join('');
+  $('#none').hidden=!!r.length;$('#more').hidden=r.length<=shown;$('#more').textContent=`Show ${Math.min(8,r.length-shown)} more`;tray();
+}
+function tray(){const l=items.filter(p=>liked.has(p.id));$('#list').hidden=!l.length;$('#list span').textContent=l.length+' shortlisted';$('#list a').href=wa('Hi Furniq, I have shortlisted:\n'+l.map(p=>'• '+line(p)).join('\n')+'\nPlease share availability and customisation options.');clearTimeout(tray.t);tray.t=setTimeout(()=>attach($('#list a'),l),200)}
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=vis().findIndex(c=>c.id===b.dataset.c);$('#q').value='';shown=8;chosen=true;cat=i<0?'all':vis()[i].id;if(i>=0)turn(i);document.startViewTransition&&!calm?document.startViewTransition(paint):paint()};
+$('#q').oninput=()=>{shown=8;paint()};$('#sort').onchange=paint;$('#more').onclick=()=>{shown+=8;paint()};
+const tap=e=>{const c=e.target.closest('.c');if(!c)return;const h=e.target.closest('.hrt');if(h){const id=c.dataset.id;liked.has(id)?liked.delete(id):liked.add(id);h.setAttribute('aria-pressed',liked.has(id));try{localStorage.setItem('fq-like',JSON.stringify([...liked]))}catch{}tray()}else if(e.target.closest('.open'))view(items.find(p=>p.id===c.dataset.id))};$('#grid').onclick=tap;$('#seen').onclick=tap;
+for(const box of[$('#grid'),$('#ask'),$('#seen')]){let last;box.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const c=e.target.closest('.c');if(last&&last!==c){last.removeAttribute('style')}last=c;if(!c)return;const r=c.querySelector('.pic').getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=Math.min(1,(e.clientY-r.top)/r.height);for(const[k,v]of[['--ry',(x-.5)*13+'deg'],['--rx',(.5-y)*11+'deg'],['--tx',(x-.5)*14+'px'],['--ty',(y-.5)*10+'px'],['--mx',x*100+'%'],['--my',y*100+'%']])c.style.setProperty(k,v)});box.addEventListener('pointerleave',()=>last?.removeAttribute('style'))}
+function view(p){
+  $('#dp').innerHTML=`${pic(p)}<div id="dt"><h2 id="dn">${esc(p.name)}</h2><p class="pr">${cost(p)}</p><p>${esc(p.note||'')}${p.max>p.price?' Price depends on the option you choose.':''}</p><label>Your room or size<input id="v-size" placeholder="e.g. 7 ft wall, 3 seater"></label>${p.custom?`<label>Upholstery and colour<input id="v-fab" placeholder="e.g. leatherite, tan"></label><div class="dots6" role="group" aria-label="Pick a colour">${cols.map(c=>`<button style="--c:${c[1]}" aria-label="${c[0]}" title="${c[0]}" aria-pressed="false"></button>`).join('')}</div>`:''}<a class="b g" target="_blank" rel="noopener">Ask about this on WhatsApp</a><p class="hint">${hint}</p><ul><li>Nothing to pay now. You send the message yourself.</li><li>1 year warranty and 2 years of on-demand service</li></ul></div>`;
+  const a=$('#dt .b'),f=()=>a.href=wa(`Hi Furniq, I am interested in ${p.name} (${cost(p)}).`+(/^https:/.test(p.link||'')?`\nPhoto: ${p.link}`:'')+($('#v-size').value?`\nSize: ${$('#v-size').value}`:'')+($('#v-fab')?.value?`\nUpholstery and colour: ${$('#v-fab').value}`:''));f();attach(a,[p]);$('#dt').oninput=f;$$('.dots6 button').forEach((b,i)=>b.onclick=()=>{$('#v-fab').value=cols[i][0];$$('.dots6 button').forEach(x=>x.setAttribute('aria-pressed',x===b));f()});
+  seen=[p.id,...seen.filter(i=>i!==p.id)].slice(0,8);try{localStorage.setItem('fq-seen',JSON.stringify(seen))}catch{}paintSeen();$('#view').showModal();
+}
+$$('dialog').forEach(d=>{d.querySelector('.x').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d&&d.id==='view')d.close()})});
+
+/* people take weeks to buy furniture: remember what they looked at, on their own device */
+let seen=[];try{seen=JSON.parse(localStorage.getItem('fq-seen')||'[]')}catch{}
+function paintSeen(){const l=seen.map(i=>live().find(p=>p.id===i)).filter(Boolean).slice(0,4);$('#seen').hidden=!l.length;$('#seen>div').innerHTML=l.map(p=>card(p)).join('')}
+
+/* guided finder: at most three questions, never an empty answer */
+const kinds={sofa:[['Corner or lounger',/corner|lounger/i],['Straight sofa',/^(?!.*(corner|lounger))/i]],bed:[['Wooden',/teak|diwan/i],['Cushioned',/quanta|cushion/i]],dining:[['Chairs',/chair/i],['Table base',/base/i]],table:[['Storage inside',/storage/i],['Set of 2',/set of 2/i],['Single table',/^(?!.*(storage|set of 2))/i]]};
+let ans={};
+function finder(){
+  const L=live();$('#tot').textContent=L.length;const c=vis().find(c=>c.id===ans.cat),K=c&&kinds[c.id]?.map(k=>({n:k[0],l:L.filter(p=>p.cat===c.id&&k[1].test(p.name+' '+(p.note||'')))})).filter(k=>k.l.length);
+  const total=c&&!(K?.length>1)?2:3,set=c?(ans.kind!=null&&K?.[ans.kind]?K[ans.kind].l:L.filter(p=>p.cat===c.id)):[];
+  let s=!c?0:(K?.length>1&&ans.kind==null)?1:ans.max==null?total-1:total,html='';
+  if(s===0)html='<h3>What are you looking for?</h3><div class="op">'+vis().filter(c=>L.some(p=>p.cat===c.id)).map(c=>`<button data-cat="${esc(c.id)}"><img alt="" loading="lazy" src="${esc(src(c.cover)||src(L.find(p=>p.cat===c.id).img))}">${esc(c.name)}</button>`).join('')+'</div>';
+  else if(s===1&&total===3)html='<h3>Which kind?</h3><div class="op">'+K.map((k,i)=>`<button data-kind="${i}">${esc(k.n)}<small>${k.l.length} to choose from</small></button>`).join('')+'</div>';
+  else if(s<total){const P=[...new Set(set.map(p=>p.price))].sort((a,b)=>a-b),q=[...new Set([P[Math.floor((P.length-1)/3)],P[Math.floor((P.length-1)*2/3)],P[P.length-1]])];
+    html='<h3>What would you like to spend?</h3><div class="op">'+q.map(v=>`<button data-max="${v}">Up to ${inr(v)}<small>${set.filter(p=>p.price<=v).length} fit</small></button>`).join('')+'</div>'}
+  else{const m=set.filter(p=>p.price<=ans.max).sort((a,b)=>a.price-b.price),n=m.length,w=n>2?[m[0],m[n>>1],m[n-1]]:m,t=n>2&&m[0].price<m[n-1].price?['Lowest price','In between','Top of your budget']:['Match','Match','Match'];
+    html=`<h3>${w.length===1?'Your match':`Your ${w.length} matches`}</h3><div class="g3">${w.map((p,i)=>card(p,t[i])).join('')}</div><div class="fa"><a class="b g" target="_blank" rel="noopener" href="${esc(wa('Hi Furniq, your website matched me with:\n'+w.map(p=>'• '+line(p)).join('\n')+'\nWhich would you suggest for my home?'))}">Ask which suits my home</a></div>`}
+  if(s){html=html.endsWith('</a></div>')?html.slice(0,-6):html+'<div class="fa">';html+=`<button class="b" data-back>Back</button>${s>1?'<button class="b" data-over>Start again</button>':''}</div>`}
+  if(s===total)html+=`<p class="hint">${hint}</p>`;
+  $('#ask').innerHTML=html;if(s===total)attach($('#ask .fa a'),[...document.querySelectorAll('#ask .c')].map(e=>L.find(p=>p.id===e.dataset.id)));$$('#dots i').forEach((d,i)=>{d.className=i<Math.min(s+1,total)?'on':'';d.hidden=i>=total});$('#step').textContent=s<total?`Question ${s+1} of ${total}`:'Done. Tap a piece to see it up close.';
+}
+$('#ask').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.cat)ans={cat:d.cat};else if(d.kind)ans.kind=+d.kind;else if(d.max)ans.max=+d.max;else if('over'in d)ans={};else if('back'in d){if(ans.max!=null)delete ans.max;else if(ans.kind!=null)delete ans.kind;else ans={}}else return tap(e);
+  finder()};
+
+/* manage */
+const hosted=!window.claude?.use; /* outside claude.ai: no database, so edits are kept by downloading catalog.json */
+const small=async f=>{const u=URL.createObjectURL(f),i=await load(u),s=Math.min(1,900/Math.max(i.width,i.height)),k=document.createElement('canvas');k.width=i.width*s;k.height=i.height*s;const x=k.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,k.width,k.height);x.drawImage(i,0,0,k.width,k.height);URL.revokeObjectURL(u);return k.toDataURL('image/jpeg',.85)};
+if(hosted){const b=document.createElement('button');b.className='b';b.id='m-file';b.textContent='Download catalog.json';b.style.marginBottom='18px';$('#ms').after(b);b.onclick=()=>{const a=document.createElement('a'),nat=[...items].sort((x,y)=>/^p\d+$/.test(y.id)-/^p\d+$/.test(x.id));a.href=URL.createObjectURL(new Blob([JSON.stringify({categories:cats,products:nat,site},null,1)],{type:'application/json'}));a.download='catalog.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);say('Downloaded. Replace catalog.json in the GitHub repository to make the changes live.')}}
+let db=null,assets=null,tab='products',edit=null,mq='';
+const say=t=>$('#ms').textContent=t;
+const all=()=>{build();paintSite();wheelBuild();paint();finder();paintSeen()};
+async function save(kind,id,data){
+  if(db){try{await(data?db.doc(kind+'/'+id).set({...data,id}):db.doc(kind+'/'+id).delete())}catch(e){say('Not saved: '+(e.message||'you may not have edit access.'));return false}}
+  if(kind==='site')site={...site0,...data};else if(data)ov[kind][id]=data;else delete ov[kind][id];
+  all();say(db?'Saved. The site is updated.':hosted?'Applied on your screen only. Download catalog.json below and upload it to GitHub to keep it.':'Applied for this visit. Open the page signed in with edit access to keep changes.');return true}
+const fld=(id,l,v,x='')=>`<label ${x.includes('wide')?'class="w"':''}>${l}<input id="${id}" value="${esc(v)}" ${x.replace('wide','')}></label>`;
+const ck=(id,l,v)=>`<label class="ck"><input type="checkbox" id="${id}" ${v?'checked':''}>${l}</label>`;
+function manage(){
+  $$('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tab));const m=$('#mb');
+  if(tab==='home'){m.innerHTML=`<div class="fm">${fld('h-headline','Headline',site.headline,'wide')}<label class="w">Introduction<textarea id="h-intro" rows="3">${esc(site.intro)}</textarea></label><label class="w">Four promises, one per line: title | detail<textarea id="h-facts" rows="5">${esc(site.facts)}</textarea></label>${fld('h-whatsapp','WhatsApp number with country code',site.whatsapp)}${fld('h-phone','Phone shown',site.phone)}${fld('h-address','Address',site.address,'wide')}</div><div class="act"><button class="b g" id="m-save">Save homepage</button></div>`;
+    $('#m-save').onclick=()=>save('site','home',Object.fromEntries(['headline','intro','facts','whatsapp','phone','address'].map(k=>[k,$('#h-'+k).value.trim()])));return}
+  if(edit){const n=!edit.id,P=tab==='products',o=edit;
+    m.innerHTML=`<div class="fm">${fld('e-name','Name',o.name,'wide')}${P?`<label>Category<select id="e-cat">${cats.map(c=>`<option value="${esc(c.id)}" ${c.id===o.cat?'selected':''}>${esc(c.name)}</option>`).join('')}</select></label>${fld('e-price','Price in ₹',o.price,'type="number" min="0"')}${fld('e-max','Highest price, if it varies',o.max||'','type="number" min="0"')}`:fld('e-order','Position on the wheel',o.order||cats.length+1,'type="number" min="1"')}${P||assets?`<label ${P?'':''}>${P?'Photo':'Wheel picture'}<input type="file" id="e-file" accept="image/*"></label>`:''}${P?fld('e-note','Description',o.note,'wide')+ck('e-custom','Can be customised',o.custom):''}${ck('e-hidden','Hide from the site',o.hidden)}</div><div class="act"><button class="b g" id="m-save">Save</button><button class="b o" id="m-back">Back</button>${!n&&ov[tab][o.id]?`<button class="b o" id="m-undo">${/^p\d+$/.test(o.id)||base.categories.some(c=>c.id===o.id)?'Restore original':'Delete'}</button>`:''}</div>`;
+    $('#m-back').onclick=()=>{edit=null;manage()};
+    if($('#m-undo'))$('#m-undo').onclick=async()=>{if(await save(tab,o.id,null)){edit=null;manage()}};
+    $('#m-save').onclick=async()=>{const name=$('#e-name').value.trim();if(!name)return say('Give it a name first.');
+      const d=P?{name,cat:$('#e-cat').value,price:+$('#e-price').value||0,max:+$('#e-max').value||0,note:$('#e-note').value.trim(),custom:$('#e-custom').checked,img:o.img||'',photo:!!o.photo,link:o.link||''}:{name,order:+$('#e-order').value||99,cover:o.cover||''};
+      d.hidden=$('#e-hidden').checked;if(P&&!d.price)return say('Add a price first.');
+      const f=$('#e-file')?.files[0];if(f){say('Uploading photo…');try{const u=assets?'/_blob/'+(await assets.upload(f)).id:await small(f);if(P){d.img=u;d.photo=true;d.link=''}else d.cover=u}catch(e){return say('Photo not uploaded: '+(e.message||'try a JPG or PNG.'))}}
+      if(P&&!d.img)return say('Add a photo first.');
+      if(await save(tab,o.id||(P?'n':'c')+Date.now(),d)){edit=null;manage()}};return}
+  const P=tab==='products',L=(P?items:cats).filter(x=>!mq||x.name.toLowerCase().includes(mq));
+  m.innerHTML=`<div class="tl"><input id="m-q" type="search" placeholder="Find ${tab}" aria-label="Find" value="${esc(mq)}"><button class="b g" id="m-add">Add ${P?'product':'category'}</button></div>`+L.map(x=>`<div class="r${x.hidden?' off':''}"><img alt="" loading="lazy" src="${esc(src(P?x.img:x.cover))}"><div>${esc(x.name)}<small>${P?esc(cats.find(c=>c.id===x.cat)?.name)+', '+cost(x):items.filter(p=>p.cat===x.id).length+' products'}${x.hidden?', hidden':''}</small></div><button data-h="${esc(x.id)}">${x.hidden?'Show':'Hide'}</button><button data-e="${esc(x.id)}">Edit</button></div>`).join('');
+  $('#m-q').oninput=e=>{mq=e.target.value.toLowerCase();manage();const i=$('#m-q');i.focus();i.setSelectionRange(99,99)};
+  $('#m-add').onclick=()=>{edit=P?{cat:cats[0]?.id}:{};manage()};
+  m.onclick=async e=>{const b=e.target.closest('[data-e],[data-h]');if(!b)return;const x=(P?items:cats).find(x=>x.id===(b.dataset.e||b.dataset.h));if(b.dataset.e){edit={...x};manage()}else{const{id,...d}=x;await save(tab,id,{...d,hidden:!x.hidden});manage()}};
+}
+$$('.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;edit=null;mq='';manage()});
+$('#mg').onclick=()=>{edit=null;manage();$('#man').showModal()};
+
+paintSite();
+fetch('catalog.json').then(r=>r.json()).then(j=>{base=j;if(j.site)Object.assign(site0,j.site),site={...site0,...site,...j.site};all()}).catch(()=>{$('#none').textContent='The catalogue could not load. Please refresh.';$('#none').hidden=false});
+(async()=>{const c=window.claude;if(!c?.use)return;c.use('assets').then(a=>assets=a).catch(()=>{});
+  try{db=await c.use('db')}catch{}if(!db)return;const bad=()=>{};
+  for(const k of['products','categories'])db.collection(k).onSnapshot(s=>{ov[k]={};s.docs.forEach(d=>{const v=d.data();if(v?.id)ov[k][v.id]={...v}});if(base.products.length)all()},bad);
+  db.doc('site/home').onSnapshot(s=>{site={...site0,...(s.exists?s.data():{})};paintSite();tray()},bad);
+})();
+}
+</script></body></html>
